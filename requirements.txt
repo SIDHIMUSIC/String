@@ -1,0 +1,9 @@
+pyrotgfork
+telethon
+flask
+tgcrypto
+asyncio
+werkzeug
+motor
+
+
